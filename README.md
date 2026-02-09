@@ -703,3 +703,159 @@ export default function RoadmapDashboard() {
     </div>
   );
 }
+
+
+
+Azure AI Learning Path
+├── Azure Fundamentals
+│   ├── Cloud Concepts
+│   │   ├── Public, Private, Hybrid Cloud
+│   │   ├── CapEx vs OpEx
+│   │   ├── IaaS, PaaS, SaaS
+│   │   └── Azure Regions, Availability Zones, Resource Groups
+│   ├── Azure Portal, CLI, PowerShell, Cloud Shell
+│   ├── Azure Resource Manager (ARM)
+│   └── Subscriptions, Management Groups, Billing
+├── Identity and Access Management (Microsoft Entra ID / Azure AD)
+│   ├── Core Concepts
+│   │   ├── Tenants, Domains
+│   │   ├── Users, Guests, B2B/B2C
+│   │   └── Groups (Security, Microsoft 365)
+│   ├── Authentication
+│   │   ├── Passwordless, MFA
+│   │   ├── SSO, Federation
+│   │   └── Conditional Access Policies
+│   ├── Authorization
+│   │   ├── RBAC (Built-in Roles, Custom Roles)
+│   │   ├── PIM (Privileged Identity Management)
+│   │   └── Administrative Units
+│   ├── Identity Protection
+│   │   ├── Risk Detection
+│   │   └── Identity Governance (Entitlement Management, Access Reviews)
+│   └── Hybrid Identity
+│       ├── Entra Connect Sync
+│       └── Pass-through Authentication
+├── Networking
+│   ├── Virtual Network (VNet)
+│   │   ├── Address Spaces, Peering (VNet Peering, Global Peering)
+│   │   ├── DNS Resolution
+│   │   └── Service Endpoints
+│   ├── Subnets
+│   │   ├── Subnet Delegation
+│   │   └── Address Allocation
+│   ├── Network Security
+│   │   ├── Network Security Groups (NSG)
+│   │   ├── Application Security Groups (ASG)
+│   │   ├── DDoS Protection
+│   │   └── Azure Firewall
+│   ├── Connectivity
+│   │   ├── VPN Gateway (Site-to-Site, Point-to-Site)
+│   │   ├── ExpressRoute
+│   │   └── Virtual WAN
+│   ├── Load Balancing
+│   │   ├── Azure Load Balancer
+│   │   ├── Application Gateway
+│   │   └── Azure Front Door
+│   └── Private Access
+│       ├── Private Link
+│       └── Private Endpoint
+├── Compute
+│   ├── Azure Virtual Machines
+│   │   ├── VM Sizes, Series (General, Compute-Optimized, etc.)
+│   │   ├── Disks (Managed, Ultra, Premium SSD)
+│   │   ├── Availability Sets, Zones, Scale Sets
+│   │   ├── Extensions, Custom Script
+│   │   └── Proximity Placement Groups
+│   └── Azure Kubernetes Service (AKS)
+│       ├── Clusters
+│       │   ├── Cluster Architecture (Control Plane, Nodes)
+│       │   ├── Upgrades, Scaling
+│       │   └── AKS Add-ons
+│       ├── Node Pools
+│       │   ├── System vs User Pools
+│       │   ├── Spot, GPU, Burst
+│       │   └── Auto-scaling
+│       ├── Networking in AKS
+│       │   ├── Azure CNI, Kubenet
+│       │   └── Ingress, Load Balancer
+│       ├── Storage in AKS
+│       │   ├── Persistent Volumes (Azure Disk, Azure Files)
+│       │   └── CSI Drivers
+│       └── Security & Governance
+│           ├── Azure Policy for AKS
+│           ├── RBAC, Network Policy
+│           └── Pod Identity
+├── Storage
+│   ├── Azure Blob Storage (Hot, Cool, Archive)
+│   ├── Azure Files
+│   ├── Azure Disk Storage
+│   ├── Azure Table/Queue Storage
+│   └── Data Lake Storage Gen2
+├── Data & AI Services
+│   ├── Azure Data Factory
+│   │   ├── Pipelines, Triggers
+│   │   ├── Integration Runtimes
+│   │   └── Mapping Data Flows
+│   ├── Azure Databricks
+│   │   ├── Workspaces, Clusters
+│   │   ├── Notebooks, Jobs
+│   │   └── Delta Lake
+│   ├── Azure Synapse Analytics
+│   └── Azure Cosmos DB
+│       ├── APIs (Core SQL, MongoDB, Cassandra, etc.)
+│       ├── Partitioning, RU/s
+│       └── Multi-region Replication
+├── Generative AI
+│   ├── Azure OpenAI Service
+│   │   ├── Models (GPT-4o, GPT-4 Turbo, Embeddings)
+│   │   ├── Deployments, Quotas
+│   │   ├── Content Filtering
+│   │   └── Fine-tuning (Supervised, Assistants API)
+│   ├── Prompt Engineering
+│   │   ├── Best Practices
+│   │   ├── Chain-of-Thought, Few-Shot
+│   │   └── Role Prompting
+│   ├── Retrieval-Augmented Generation (RAG)
+│   │   ├── Vector Search (Azure AI Search)
+│   │   ├── Chunking Strategies
+│   │   └── Hybrid Search
+│   ├── Azure AI Studio
+│   │   ├── Hub, Projects
+│   │   ├── Model Catalog
+│   │   └── Playground
+│   ├── Azure Machine Learning
+│   │   ├── Workspaces, Compute
+│   │   ├── Designer (Low-Code)
+│   │   ├── Automated ML
+│   │   └── Responsible AI
+│   └── Agents & Tools
+│       ├── Semantic Kernel
+│       └── Copilot Studio
+├── Infrastructure as Code (Terraform on Azure)
+│   ├── Terraform Basics
+│   │   ├── Configuration Files (main.tf, variables.tf)
+│   │   ├── State Management (Remote Backend)
+│   │   └── Modules
+│   ├── Azure Provider
+│   │   ├── Authentication (CLI, SPN)
+│   │   └── Resource Blocks
+│   ├── Provisioning Key Resources
+│   │   ├── Resource Groups, VNets, Subnets
+│   │   ├── AKS Clusters
+│   │   ├── VMs, Storage
+│   │   ├── Entra ID Resources
+│   │   └── AI Services (OpenAI, Cognitive)
+│   ├── Advanced Patterns
+│   │   ├── Loops, Conditionals
+│   │   ├── Workspaces
+│   │   └── Integration with Azure DevOps/Pipelines
+│   └── Best Practices
+│       ├── Naming Conventions
+│       ├── Security (Secrets Management)
+│       └── Drift Detection
+├── Security, Monitoring & Governance
+│   ├── Microsoft Defender for Cloud
+│   ├── Azure Monitor, Log Analytics
+│   ├── Azure Policy
+│   ├── Azure Blueprints
+│   └── Cost Management
